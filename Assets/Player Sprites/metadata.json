@@ -1,0 +1,34 @@
+{
+  "source_image": "A_set_of_2D_digital_pixel_art_sprites_features_a_y.png",
+  "frame_count_in_source": 3,
+  "single_frame_size": {
+    "width": 512,
+    "height": 1024
+  },
+  "generated_files": {
+    "individual_frames": [
+      "walk_frame.png",
+      "jump_frame.png",
+      "idle_frame.png",
+      "walk_frame_left.png",
+      "jump_frame_left.png",
+      "idle_frame_left.png"
+    ],
+    "sheets": [
+      "spritesheet_right_3frames.png",
+      "spritesheet_left_3frames.png",
+      "spritesheet_walk_right_2frames.png",
+      "spritesheet_walk_left_2frames.png",
+      "sprite_jump_right.png",
+      "sprite_jump_left.png"
+    ]
+  },
+  "unity_instructions": [
+    "Import the PNG into Unity's Assets folder.",
+    "Select the PNG -> Inspector -> Sprite Mode: Multiple (for sheets).",
+    "Set Pixels Per Unit: 100 (or your project standard).",
+    "In Sprite Editor -> Slice -> Grid By Cell Size: set cell size to 512 x 1024 for the 3-frame sheets.",
+    "For single-frame jump PNGs, set Sprite Mode: Single.",
+    "Create Animation clips in Unity using the sliced sprites (e.g., Walk_Right, Walk_Left, Jump_Right, Jump_Left)."
+  ]
+}
